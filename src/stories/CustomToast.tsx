@@ -28,7 +28,7 @@ const CustomToast: React.FC<CustomToastProps> = ({
   return (
     <div
       style={{
-        backgroundColor: backgroundMap[status],
+        background: backgroundMap[status],
         padding: "16px 24px",
         borderRadius: "8px",
         display: "flex",
